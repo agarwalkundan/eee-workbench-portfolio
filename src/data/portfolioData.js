@@ -510,7 +510,7 @@ export const CONTACT_DATA = {
   emailPlaceholderNote: 'Placeholder email — update CONTACT_DATA.email in src/data/portfolioData.js',
   linkedin: 'https://www.linkedin.com/in/kundan-agarwal-outreach/',
   github: 'https://github.com/agarwalkundan',
-  resumeUrl: '/Kundan_Agarwal_Resume.pdf',
+  resumeUrl: `${import.meta.env?.BASE_URL || '/'}Kundan_Agarwal_Resume.pdf`,
   resumeFileName: 'Kundan_Agarwal_Resume.pdf',
   availability: 'Based in Bengaluru · Open to EEE, Power Systems, EV & Embedded Hardware internships.',
 };
